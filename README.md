@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Massaroni alex @rh363
 - 👀 I’m interested in the linux world and opensource philosophy.
-- 🌱 I’m a sysadmin and developer at SEEWEB.
+- 🌱 Backend & Reliability Engineer at Cubbit
 - 💻 Currently working on different backend and frontend projects.
 - 📫 [Linkedin](https://www.linkedin.com/in/alex-massaroni/)/[Email](mailto:alex.massaroni2004@gmail.com)
 
